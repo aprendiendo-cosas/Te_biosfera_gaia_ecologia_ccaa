@@ -8,11 +8,11 @@
 
 ![portada](https://github.com/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa/raw/2026_2027/imagenes/portada.png)
 
-
+[TOC]
 
 ## 1. Objetivos 
 
-Esta sesión será la última de la asignatura. En ella trataremos de ver el mundo con las gafas de mayor escala de las que disponemos. Analizaremos el funcionamiento ecológico del mundo a escala global. Para ello utilizaremos la hipótesis Gaia, controvertida pero muy interesante. Ella nos ayudará a sasisfacer los siguientes objetivos de aprendizaje:
+Esta sesión será la última de la asignatura. En ella trataremos de ver el mundo con las gafas de mayor escala de las que disponemos. Analizaremos el funcionamiento ecológico del mundo a escala global. Para ello utilizaremos la hipótesis Gaia, controvertida pero muy interesante. Ella nos ayudará a satisfacer los siguientes objetivos de aprendizaje:
 
 + Entender de manera más profunda el concepto de sistema complejo y de propiedad emergente.
 + Comprender el concepto de homeostasis planetaria.
@@ -184,7 +184,7 @@ Parece que en el universo se ven favorecidos los procesos que, como la caída de
 
 > **Pregunta del aula.** ¿No contradice un planeta vivo, que no está en equilibrio, la tendencia a la entropía?
 >
-> **Respuesta.** No. La aparente contradicción se debe a que solemos entender la entropía como el estado al que se llega en el equilibrio termodinámico. Esa situación se parece a la de la roca que ya ha caído: se ha generado mucha entropía y el sistema está en equilibrio. Lo que parece verse favorecido, sin embargo, es la producción de entropía en cada lapso de tiempo, y en eso los procesos biológicos son más eficaces que los no biológicos. La vida no incumple las leyes de la termodinámica. Lo que hace es retrasar la llegada del equilibrio y, durante ese retraso, disipar más energía. Es una cuestión difícil, que no está completamente resuelta. [Referencia: vídeo del canal Veritasium sobre la entropía]
+> **Respuesta.** No. La aparente contradicción se debe a que solemos entender la entropía como el estado al que se llega en el equilibrio termodinámico. Esa situación se parece a la de la roca que ya ha caído: se ha generado mucha entropía y el sistema está en equilibrio. Lo que parece verse favorecido, sin embargo, es la producción de entropía en cada lapso de tiempo, y en eso los procesos biológicos son más eficaces que los no biológicos. La vida no incumple las leyes de la termodinámica. Lo que hace es retrasar la llegada del equilibrio y, durante ese retraso, disipar más energía. Es una cuestión difícil, que no está completamente resuelta. En [este](https://www.youtube.com/watch?v=hRLMIFZWqnw) vídeo de Veritasum hay información muy relevante sobre esto.
 
 ### 6.3. Los atractores de la ecología
 
