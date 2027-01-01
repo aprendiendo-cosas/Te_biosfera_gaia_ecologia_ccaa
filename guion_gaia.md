@@ -6,7 +6,7 @@
 > + **_Autor_**: Curro Bonet-García (fjbonet@uco.es)
 > + **Duración**: Aproximadamente 1 hora.
 
-![portada](https://github.com/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa/raw/2025_2026/imagenes/portada.png)
+![portada](https://github.com/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa/raw/2026_2027/imagenes/portada.png)
 
 
 
@@ -19,6 +19,7 @@ Esta sesión será la última de la asignatura. En ella trataremos de ver el mun
 + Entender los cambios que han ocurrido en los ciclos biogeoquímicos en el dominio del tiempo.
 + Comprender todo lo visto en la asignatura a la luz de la segunda ley de la termodinámica
 
+Para la clase, usamos [esta](https://github.com/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa/raw/refs/tags/2026_2027/presentacion/gaia.pptx) presentación. 
 
 
 ## 2. La Tierra como sistema
@@ -27,7 +28,9 @@ Esta sesión será la última de la asignatura. En ella trataremos de ver el mun
 
 El punto de partida de este capítulo es una gráfica que abarca toda la historia del planeta. En el eje horizontal aparece el tiempo, medido en miles de millones de años, desde el origen de la Tierra hasta la actualidad. En el eje vertical se representan la luminosidad del Sol, la temperatura media de la Tierra y la concentración de varios gases en la atmósfera. Hasta ahora no habíamos necesitado una escala temporal tan amplia para explicar un proceso ecológico.
 
-[Figura: evolución de la luminosidad del Sol, de la temperatura media de la Tierra y de las concentraciones atmosféricas de CO2, metano y oxígeno desde el origen del planeta hasta la actualidad]
+<img src="https://github.com/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa/raw/2026_2027/imagenes/evolucion_sol_temperatura_gases.png" alt="Evolución de la luminosidad del Sol, de la temperatura de la Tierra y de los gases de la atmósfera" width="750">
+
+*Evolución de la luminosidad del Sol, de la temperatura media de la Tierra y de las concentraciones atmosféricas de CO2, metano y oxígeno a lo largo de la historia del planeta.*
 
 La primera curva describe la luminosidad del Sol. Salvo un descenso inicial, propio de la formación del Sol y anterior a la aparición de la vida, su tendencia es un aumento paulatino. Ese descenso corresponde probablemente a la etapa en la que el Sol joven todavía se contraía y perdía luminosidad. Duró unas decenas de millones de años, mucho menos de lo que sugiere la gráfica. A escala de eones (un **eón** equivale a mil millones de años), el Sol ha emitido cada vez más energía. Si no hubiera intervenido ningún otro factor, la Tierra se habría calentado de forma considerable.
 
@@ -57,12 +60,10 @@ La idea surgió de una manera curiosa, vinculada a la exploración espacial. En 
 
 La respuesta de Lovelock fue propia de un químico. En lugar de buscar organismos, comparó la composición de las atmósferas de los tres planetas rocosos del sistema solar que tienen una atmósfera apreciable: Venus, la Tierra y Marte.
 
-| Gas  | Venus  | Tierra  | Marte  |
-| ---- | ------ | ------- | ------ |
-| CO2  | 96,5 % | 0,03 %  | 95 %   |
-| N2   | 3,5 %  | 79 %    | 2,7 %  |
-| O2   | trazas | 21 %    | 0,13 % |
-| CH4  | 0,0    | 1,7 ppm | 0,0    |
+<img src="https://github.com/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa/raw/2026_2027/imagenes/atmosferas_venus_tierra_marte.png" alt="Venus, la Tierra y Marte" width="600">
+
+*Las atmósferas de Venus y Marte están cerca del equilibrio químico. La de la Tierra no lo está, debido a la actividad de los seres vivos.*
+
 
 La tabla muestra dos situaciones muy diferentes. En Venus, en torno al 96 % de la atmósfera es CO2, con poco nitrógeno, muy poco oxígeno y casi nada de metano. La composición de la atmósfera de Marte es parecida. La de la Tierra, en cambio, parece invertida: tiene muy poco CO2, muchísimo nitrógeno, mucho oxígeno y una pequeña cantidad de metano.
 
@@ -112,7 +113,9 @@ Para mostrar cómo podría funcionar una regulación de este tipo, Lovelock ide�
 
 Las dos especies tienen el mismo nicho ecológico, definido como un rango de supervivencia en función de la temperatura, y el mismo óptimo, situado en 22,5 °C. Lo que las diferencia es la temperatura que alcanza cada una en un mismo ambiente. Las margaritas blancas están más frías que su entorno, puesto que reflejan buena parte de la energía que reciben. Las negras, en cambio, están más calientes, porque la absorben. Por eso las negras prosperan cuando el Sol es débil, ya que se acercan antes a su óptimo, y las blancas lo hacen cuando el Sol es intenso, porque evitan el exceso de calor. Con estos elementos y unas ecuaciones muy sencillas se puede simular qué ocurre cuando cambia la luminosidad del Sol.
 
-[Figura: simulación de *Daisyworld*. Arriba, superficie ocupada por margaritas negras, margaritas blancas y suelo desnudo en función de la luminosidad solar, desde el 70 % de la actual. Abajo, temperatura de un planeta con margaritas y de un planeta desierto]
+<img src="https://github.com/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa/raw/2026_2027/imagenes/daisyworld_simulacion.png" alt="Simulación de Daisyworld" width="420">
+
+*Simulación de Daisyworld. Arriba, superficie ocupada por margaritas negras (línea negra), margaritas blancas (línea azul) y suelo desnudo (línea marrón) en función de la luminosidad solar, desde el 70 % de la actual. Abajo, temperatura de un planeta con margaritas (línea verde) y de un planeta desierto (línea marrón). Fuente: [simulador de Ginger Booth](https://gingerbooth.com/html5/daisy/daisy.html).*
 
 Conforme aumenta la luminosidad, las margaritas blancas ocupan cada vez más superficie y desplazan a las negras. El resultado se aprecia al comparar la temperatura de dos planetas. En uno desierto, la temperatura crece de manera más o menos lineal con la luminosidad de la estrella. En el planeta con las dos margaritas hay un periodo largo en el que la temperatura permanece casi constante. Primero se establece la homeostasis, después se mantiene y, por último, colapsa.
 
@@ -126,7 +129,7 @@ Lovelock planteó que la vida regula varios procesos globales. Los dos primeros,
 
 ### 5.1. La temperatura y la composición de la atmósfera
 
-Volvamos al enigma inicial: ¿cómo pudo mantenerse estable la temperatura de la Tierra con un Sol cada vez más luminoso? No hay una respuesta definitiva y existen varias teorías. La que se expone aquí otorga el papel principal a la fotosíntesis.
+Volvamos al enigma inicial: ¿cómo pudo mantenerse estable la temperatura de la Tierra con un Sol cada vez más luminoso? Cuando se originó la vida, el Sol emitía en torno a un 30 % menos de energía que en la actualidad. Aun así, el clima era relativamente confortable, porque en la atmósfera había una gran cantidad de gases de efecto invernadero. Sin ellos, la temperatura habría sido de unos -15 °C. No hay una respuesta definitiva y existen varias teorías. La que se expone aquí otorga el papel principal a la fotosíntesis.
 
 Hace más de 2.400 millones de años, en un planeta poblado solo por organismos unicelulares, las cianobacterias desarrollaron la **fotosíntesis oxigénica**. Es la fotosíntesis que conocemos hoy, que utiliza el agua como donador de electrones y el CO2 como fuente de carbono. La fecha exacta de su origen se discute. Su primera consecuencia fue el aumento de la concentración de oxígeno, que “contaminó” la atmósfera. Ambos hechos no fueron necesariamente simultáneos: el oxígeno no se acumuló en la atmósfera hasta la Gran Oxidación, hace unos 2.400 millones de años, y la fotosíntesis oxigénica pudo surgir bastante antes. Muchos organismos que no podían vivir con oxígeno murieron o quedaron restringidos a ambientes anóxicos, como los sedimentos o las aguas profundas, donde sus descendientes siguen existiendo. La magnitud de aquella extinción no se conoce bien. Ese cambio propició, a largo plazo, una explosión de diversidad que dio lugar al tipo de biosfera que tenemos ahora, aunque la gran diversificación de los animales llegó mucho después.
 
@@ -137,11 +140,7 @@ La fotosíntesis no actuó sola. A escala geológica, el principal control del C
 El carbono retirado de la atmósfera no desapareció, sino que la vida lo fue “escondiendo” en dos grandes depósitos:
 
 - **Roca caliza.** La mayor parte de la roca caliza tiene origen biológico, aunque también existen calizas formadas por precipitación química. Entre los organismos que la producen destacan los cocolitoforales (o cocolitóforos), unas algas marinas unicelulares que se recubren de placas de carbonato cálcico. Un ejemplo actual muy abundante es *Emiliania huxleyi*, una especie que surgió hace menos de 300.000 años. El grupo en su conjunto, en cambio, es responsable desde el Mesozoico de una parte importante de la regulación que hace que nuestra atmósfera sea habitable para nosotros. Junto a otros muchos organismos, ha fijado miles de millones de toneladas de carbono. La formación de carbonato cálcico libera CO2 a corto plazo, de modo que la retirada neta de carbono depende de la meteorización previa de los silicatos.
-- **Combustibles fósiles.** Se formaron en la etapa más reciente de esta historia, también como consecuencia de la fotosíntesis.
-
-[Figura: fotografías de rocas calizas y de *Emiliania huxleyi*, una de las algas unicelulares que contribuyen a formarlas]
-
-Tampoco en este caso se trata de un proceso deliberado. Conforme sube la temperatura, se aceleran la meteorización de los silicatos y, hasta cierto límite, la productividad de los organismos fotosintetizadores. Ambos procesos retiran más CO2 de la atmósfera. No hace falta suponer que la selección natural favorezca a los organismos que enfrían el planeta, puesto que ese beneficio lo comparten todos. De esta forma se establece un mecanismo de retroalimentación: el aumento de temperatura acaba activando el proceso que la reduce.
+- **Combustibles fósiles.** Se formaron en la etapa más reciente de esta historia, también como consecuencia de la fotosíntesis. Tampoco en este caso se trata de un proceso deliberado. Conforme sube la temperatura, se aceleran la meteorización de los silicatos y, hasta cierto límite, la productividad de los organismos fotosintetizadores. Ambos procesos retiran más CO2 de la atmósfera. No hace falta suponer que la selección natural favorezca a los organismos que enfrían el planeta, puesto que ese beneficio lo comparten todos. De esta forma se establece un mecanismo de retroalimentación: el aumento de temperatura acaba activando el proceso que la reduce.
 
 > **Pregunta del aula.** Si la atmósfera primitiva era estable, ¿por qué dejó de serlo?
 >
@@ -173,13 +172,13 @@ Con esta idea podemos comparar dos planetas que reciben la misma cantidad de ene
 
 En un planeta gaiano, como la Tierra, la misma energía alimenta una enorme cantidad de procesos biológicos que producen entropía de manera continua. Una conversación, la actividad de un cerebro o la de un hígado generan cantidades apreciables de ella. Conviene matizar, no obstante, que la mayor parte de la entropía que exporta un planeta, con vida o sin ella, procede de absorber la luz solar y reemitirla como calor. La contribución directa de la biosfera es pequeña. Su efecto más claro es indirecto, porque la vida modifica el albedo, la evaporación y la composición de la atmósfera.
 
-[Figura: comparación entre un planeta no gaiano y un planeta gaiano que reciben la misma energía solar. El segundo emite más entropía]
-
 Hay, sin embargo, un matiz importante. Lo relevante no es tanto la cantidad de entropía que genera la vida en términos absolutos como la manera en que se produce: de golpe o de forma gradual, repartida en muchos pasos. Una analogía ayuda a entenderlo. Imaginemos que dejamos caer una roca y una pluma desde la misma altura, en la Tierra y no en la Luna. Supongamos también que tienen la misma masa. En ese caso, la energía que se disipa en total es la misma. Lo que cambia es cómo se disipa.
 
 La roca disipa poca energía por rozamiento con el aire durante la caída. La mayor parte se disipa al final, cuando choca con el suelo y produce calor y ruptura. La entropía generada se concentra, por tanto, casi toda en un instante y en un único paso. La pluma, en cambio, interactúa con el aire durante toda la caída y genera microturbulencias. Cada una de ellas produce una pequeña cantidad de entropía. Cuando llega al suelo, apenas le queda energía por disipar, porque el aire ha amortiguado su caída. En la Luna, sin atmósfera, la pluma caería como la roca. La analogía no demuestra que la pluma genere más entropía que la roca, ni que lo haga más deprisa. Lo que muestra es que una misma cantidad de energía puede disiparse de una vez o a través de muchos pasos intermedios. La vida se parece a la pluma: se interpone en el camino de la energía y reparte su disipación en una larga cadena de procesos.
 
-[Figura: caída de una roca, que libera casi toda su energía en el impacto, y caída de una pluma, que la disipa de forma gradual por fricción con el aire]
+<img src="https://github.com/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa/raw/2026_2027/imagenes/caida_roca_pluma.png" alt="Caída de una roca y caída de una pluma" width="650">
+
+*Caída de una roca, que libera casi toda su energía en el impacto, y caída de una pluma, que la disipa de forma gradual por fricción con el aire.*
 
 Parece que en el universo se ven favorecidos los procesos que, como la caída de la pluma, disipan energía y producen entropía de manera gradual, a través de muchos pasos intermedios. La vida pertenece a este tipo. Los seres vivos aprovechan la energía del Sol y la hacen pasar por miles de procesos, y cada uno de ellos aporta un poco de entropía al universo. Por eso, si la hipótesis es correcta, un planeta vivo es termodinámicamente más lógico que un planeta sin vida. También cobra sentido la aparición de la fotosíntesis oxigénica, que disipa energía y genera entropía de manera más eficaz que las formas de fotosíntesis anteriores.
 
@@ -195,6 +194,10 @@ Esta perspectiva permite releer buena parte de la asignatura a la luz de la term
 - El aumento de la resiliencia a lo largo de la sucesión ecológica.
 - El aumento de la capacidad de procesar energía.
 
+<img src="https://github.com/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa/raw/2026_2027/imagenes/gaia_inevitable.jpg" alt="La vida en la Tierra como proceso inevitable" width="650">
+
+*La vida como proceso “inevitable” desde el punto de vista de la termodinámica.*
+
 El último de ellos se aprecia bien en la historia de la vida. Los organismos primitivos eran poco eficaces procesando energía, mientras que hoy existen incluso bacterias capaces de aprovechar el uranio. Esto no significa que obtengan energía del núcleo de sus átomos. Algunas, como *Geobacter* y *Shewanella*, lo “respiran”: lo utilizan como aceptor de electrones, igual que nosotros utilizamos el oxígeno. Otras, como *Desulforudis audaxviator*, viven del hidrógeno que se genera en las rocas por efecto de la radiactividad. La trayectoria de la especie humana es parecida. Empezamos usando el fuego y ahora somos capaces de romper núcleos de átomos para obtener energía. Nuestros procesos de obtención y disipación de energía son también cada vez más refinados.
 
 En definitiva, la teoría de Gaia cierra el recorrido desde el individuo hasta la biosfera. Sea o no cierta en todos sus términos, permite entender el planeta como un sistema complejo cuyas propiedades emergen de la actividad de todos los organismos que lo habitan.
@@ -202,19 +205,17 @@ En definitiva, la teoría de Gaia cierra el recorrido desde el individuo hasta l
 
 
 
-
-
-Para seguir el hilo argumental anterior, usamos [esta](https://github.com/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa/raw/refs/tags/2025_2026/presentacion/gaia.pptx) presentación. 
-
-
-
-
 ****
 
-[Aquí](https://github.com/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa/archive/refs/tags/2025_2026.zip) puedes descargar un archivo .zip que contiene este guión en formato html y todo el material que incluye.
+[Aquí](https://github.com/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa/archive/refs/tags/2026_2027.zip) puedes descargar un archivo .zip que contiene este guión en formato html y todo el material que incluye.
 
 ****
-Haz click [aquí](https://github.com/aprendiendo-cosas/Te_ciclos_biogeo_ecologia_ccaa/releases) para ver cómo ha cambiado este guión en los distintos cursos académicos.
+Haz click [aquí](https://github.com/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa/releases) para ver cómo ha cambiado este guión en los distintos cursos académicos.
+
+
+---
+
+[Aquí](https://github.com/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa/blob/2026_2027/notas_imparticion_Te_biosfera_gaia_ecologia_ccaa.md) puedes ver las notas que tomó el profesor una vez que se impartió la clase.
 
 ****
  <p xmlns:cc="http://creativecommons.org/ns#" >El contenido de este repositorio se puede utilizar bajo la siguiente licencia:  <a  href="https://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1"  target="_blank" rel="license noopener noreferrer"  style="display:inline-block;">CC BY-NC-SA 4.0<img  style="height:22px!important;margin-left:3px;vertical-align:text-bottom;"   src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"  alt=""><img  style="height:22px!important;margin-left:3px;vertical-align:text-bottom;"   src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"  alt=""><img  style="height:22px!important;margin-left:3px;vertical-align:text-bottom;"   src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1"  alt=""><img  style="height:22px!important;margin-left:3px;vertical-align:text-bottom;"   src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1"  alt=""></a></p> 
